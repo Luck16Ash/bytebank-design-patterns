@@ -1,0 +1,14 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Banco de dados H2 local
+data/*.mv.db
+data/*.trace.db
+
+# Arquivos locais e temporários
+.env
+.DS_Store
